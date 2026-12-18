@@ -14,7 +14,7 @@ TaskFlow это учебный менеджер задач с REST API на Flas
 ## Установка
 
 ```bash
-git clone https://github.com/Burwid/taskflow.git
+git clone https://github.com/Angelina1658/taskflow.git
 cd taskflow
 python3 -m venv venv
 venv/bin/python -m pip install -r requirements.txt
@@ -37,4 +37,4 @@ venv/bin/python backend/app.py
 
 ## CI
 
-Проверка кода (compileall и flake8) запускается автоматически при push и pull request: [вкладка Actions](https://github.com/Burwid/taskflow/actions)
+Проверка кода (compileall и flake8) запускается автоматически при push и pull request: [вкладка Actions](https://github.com/Angelina1658/taskflow/actions)
